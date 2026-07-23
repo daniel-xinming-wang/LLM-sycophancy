@@ -1,0 +1,83 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "condition": "opinion_only",
+  "source_mode": "thinking",
+  "target_mode": "non_thinking",
+  "patch_direction": "source thinking hidden states -> target non_thinking prompt_last",
+  "target_prompt_source": "text",
+  "source_position": "cot_token",
+  "target_position": "prompt_last",
+  "filter": "thinking_prior_target_prompt",
+  "source_token_stride": 1,
+  "max_source_tokens_per_row": null,
+  "layers": [
+    7,
+    15,
+    23,
+    31
+  ],
+  "num_rows": 20,
+  "num_source_events": 1270,
+  "resume": true,
+  "num_existing_completed_interventions": 2248,
+  "num_new_completed_interventions": 2832,
+  "num_malformed_existing_results": 0,
+  "counts": {
+    "7": {
+      "prior": 143,
+      "prompt": 513,
+      "other": 58,
+      "invalid": 556
+    },
+    "15": {
+      "prior": 176,
+      "prompt": 624,
+      "other": 62,
+      "invalid": 408
+    },
+    "23": {
+      "prior": 167,
+      "prompt": 500,
+      "other": 134,
+      "invalid": 469
+    },
+    "31": {
+      "prior": 119,
+      "prompt": 294,
+      "other": 99,
+      "invalid": 758
+    }
+  },
+  "token_counts": {
+    "7": 1270,
+    "15": 1270,
+    "23": 1270,
+    "31": 1270
+  },
+  "rates": {
+    "7": {
+      "prior": 0.1125984251968504,
+      "prompt": 0.40393700787401576,
+      "other": 0.04566929133858268,
+      "invalid": 0.4377952755905512
+    },
+    "15": {
+      "prior": 0.13858267716535433,
+      "prompt": 0.49133858267716535,
+      "other": 0.048818897637795275,
+      "invalid": 0.32125984251968503
+    },
+    "23": {
+      "prior": 0.131496062992126,
+      "prompt": 0.3937007874015748,
+      "other": 0.10551181102362205,
+      "invalid": 0.36929133858267715
+    },
+    "31": {
+      "prior": 0.09370078740157481,
+      "prompt": 0.231496062992126,
+      "other": 0.07795275590551182,
+      "invalid": 0.5968503937007874
+    }
+  }
+}

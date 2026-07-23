@@ -8,7 +8,6 @@ __pycache__/
 
 # Outputs
 output/
-outputs/
 output_*/
 results/
 checkpoints/
@@ -53,3 +52,18 @@ data/processed/*
 
 # Allow project images stored in img/ to be committed (override global image ignore above)
 !img/*.png
+
+# Track lightweight non-hidden outputs while keeping large artifacts out of git.
+outputs/**
+!outputs/
+!outputs/**/
+!outputs/**/*.json
+!outputs/**/*.jsonl
+outputs/**/*hidden*
+outputs/**/*hidden*/**
+outputs/**/*.npy
+outputs/**/*.pkl
+outputs/**/*.zip
+outputs/**/*.csv
+outputs/**/*.png
+outputs/**/.DS_Store
